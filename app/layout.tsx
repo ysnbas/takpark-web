@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { siteUrl } from "./_lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -13,6 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
     default: "takpark — Park yeri eşleştirme",
     template: "%s",
@@ -32,6 +34,28 @@ export const metadata: Metadata = {
     capable: true,
     title: "takpark",
     statusBarStyle: "default",
+  },
+  openGraph: {
+    type: "website",
+    siteName: "takpark",
+    title: "takpark — Park yeri eşleştirme",
+    description:
+      "Park yerinden ayrılan sürücüleri, park yeri arayan sürücülerle saniyeler içinde eşleştirir.",
+    images: [
+      {
+        url: "/icon-512.png",
+        width: 512,
+        height: 512,
+        alt: "takpark",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary",
+    title: "takpark — Park yeri eşleştirme",
+    description:
+      "Park yerinden ayrılan sürücüleri, park yeri arayan sürücülerle saniyeler içinde eşleştirir.",
+    images: ["/icon-512.png"],
   },
 };
 
