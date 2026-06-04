@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { tr: "/", en: "/en", priority: 1.0 },
     { tr: "/tr/privacy-policy", en: "/en/privacy-policy", priority: 0.6 },
     { tr: "/tr/terms-of-service", en: "/en/terms-of-service", priority: 0.6 },
+    { tr: "/tr/account-deletion", en: "/en/account-deletion", priority: 0.6 },
   ];
 
   return pairs.flatMap(({ tr, en, priority }) => {
